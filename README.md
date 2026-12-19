@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/oulahraoui/LeetCode/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/oulahraoui/LeetCode/tree/master/0069-sqrtx) |
 ## String
 |  |
 | ------- |
@@ -35,4 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/oulahraoui/LeetCode/tree/master/0141-linked-list-cycle) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/oulahraoui/LeetCode/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/oulahraoui/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
